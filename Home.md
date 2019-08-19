@@ -14,7 +14,7 @@ Welcome to the ComputerScience wiki!
 
 ## Dan North on Estimation
 
-In [DN01][this post], Dan North explains why it is bad to break down a project into stories to give the bussiness an estimation of time or cost. It provides a precize estimate while what you should be aiming for is an accurate estimate.
+In [this post][DN01], Dan North explains why it is bad to break down a project into stories to give the bussiness an estimation of time or cost. It provides a precize estimate while what you should be aiming for is an accurate estimate.
 
 > estimation is fractal. The more fine-grained you break down the requirements, the more “edges” you will discover. This means that the more detailed you estimate, the more the total will tend towards infinity, simply due to rounding errors and the fear factors that we multiply into fine grained estimates.
 
