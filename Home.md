@@ -12,8 +12,11 @@ Welcome to the ComputerScience wiki!
 
 > Adding human resources to a late software project makes it later. - Frederich P. Brooks [MMM01]
 
+## Dan North on Estimation
 
+In [DN01][this post], Dan North explains why it is bad to break down a project into stories to give the bussiness an estimation of time or cost.
 
 
 [CON01]: https://en.wikipedia.org/wiki/Conway%27s_law "Wikipedia"
 [MMM01]: https://en.wikipedia.org/wiki/The_Mythical_Man-Month "Frederick P. Brooks, Jr. The Mythical Man-Month. 1995 [1975]. Addison-Wesley."
+[DN01]: https://dannorth.net/2009/07/01/the-perils-of-estimation/ 
