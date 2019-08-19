@@ -14,7 +14,7 @@ Welcome to the ComputerScience wiki!
 
 ## Dan North on Estimation
 
-In [DN01][this post], Dan North explains why it is bad to break down a project into stories to give the bussiness an estimation of time or cost.
+In [DN01][this post], Dan North explains why it is bad to break down a project into stories to give the bussiness an estimation of time or cost. It provides a precize estimate while what you should be aiming for is an accurate estimate.
 
 
 [CON01]: https://en.wikipedia.org/wiki/Conway%27s_law "Wikipedia"
